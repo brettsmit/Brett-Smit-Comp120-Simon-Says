@@ -6,8 +6,6 @@ For this project, we created Simon Says memory game using an Arduino Uno. The ob
 
 The game uses two LEDs (left and right), two corresponding push buttons, and a piezo speaker to provide audio feedback. Each round introduces one additional random light to the sequence, making the game progressively more challenging.
 
-The program is written in C++ using the Arduino programming environment.
-
 ## Components Used
 
 - Arduino Uno
@@ -22,8 +20,7 @@ The program is written in C++ using the Arduino programming environment.
 
 The following image shows our complete circuit design created in Tinkercad.
 
-<img width="588" height="291" alt="Screenshot 2026-12-01 at 8 02 55 PM" src="https://github.com/user-attachments/assets/4c0b683c-049d-43c2-a755-72a2db28444c" />
-
+<img width="452" height="282" alt="Screenshot 2026-12-01 at 11 00 30 PM" src="https://github.com/user-attachments/assets/7e501196-05e4-435a-8ed5-fe487057b6a3" />
 
 ### Pin Connections
 
@@ -43,15 +40,14 @@ The LEDs use resistors to limit current, while the button circuits use resistors
 ## How to Play
 
 1. Start the game by powering on the Arduino.
-2. The piezo speaker plays a short introductory tune.
-3. The Arduino randomly selects and flashes one of the two LEDs.
-4. Memorize the displayed sequence.
-5. Repeat the sequence by pressing the corresponding left and right buttons in the correct order.
-6. If the sequence is repeated correctly, a success sound plays and the game advances to the next level.
-7. Each new level adds another random light to the existing sequence.
-8. The player has 3 seconds to respond to each light. If the wrong button is pressed or the player does not respond in time, the game ends and a game-over tune plays.
-
-The game automatically restarts after 2 seconds.
+2. Press either button to begin the game
+3. The piezo speaker plays a short tune.
+4. The Arduino randomly selects and flashes one of the two LEDs.
+5. Memorize the displayed sequence.
+6. Repeat the sequence by pressing the corresponding left and right buttons in the correct order.
+7. If the sequence is repeated correctly, a success sound plays and the game advances to the next level.
+8. Each new level adds another random light to the existing sequence.
+9. The player has 3 seconds to respond to each light. If the wrong button is pressed or the player does not respond in time, the game ends and a game-over tune plays.
 
 ## Program Structure
 
@@ -77,11 +73,12 @@ The program uses functions, arrays, loops, conditional statements, and constants
 
 1. Open the Arduino source file (`.ino`) in the Arduino IDE.
 2. Connect the Arduino Uno to your computer using a USB cable.
-3. Select **Arduino Uno** as the board under Tools.
+3. Select Arduino Uno as the board under Tools.
 4. set to 9600 baud under Tools > Serial Monitor 
 5. Upload the program to the Arduino.
 6. Once the upload is complete, the game will start.
 
+Good luck!
 
 ## Group Members
 
