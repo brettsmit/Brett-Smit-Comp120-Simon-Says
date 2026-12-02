@@ -1,8 +1,8 @@
 # Brett Smit - COMP120 Project 2 – Simon Says Arduino Memory Game
 
-## Project Overview
+## Overview
 
-For this project, we created an electronic Simon Says memory game using an Arduino Uno. The objective of the game is to memorize and repeat a sequence of lights displayed by two LEDs.
+For this project, we created Simon Says memory game using an Arduino Uno. The objective of the game is to memorize and repeat a sequence of lights displayed by two LEDs.
 
 The game uses two LEDs (left and right), two corresponding push buttons, and a piezo speaker to provide audio feedback. Each round introduces one additional random light to the sequence, making the game progressively more challenging.
 
@@ -78,11 +78,10 @@ The program uses functions, arrays, loops, conditional statements, and constants
 1. Open the Arduino source file (`.ino`) in the Arduino IDE.
 2. Connect the Arduino Uno to your computer using a USB cable.
 3. Select **Arduino Uno** as the board under Tools.
-4. Select the correct COM port under Tools > Port.
+4. set to 9600 baud under Tools > Serial Monitor 
 5. Upload the program to the Arduino.
-6. Once the upload is complete, the game will automatically start.
+6. Once the upload is complete, the game will start.
 
-The Serial Monitor can also be opened at a baud rate of 9600 to view additional game information, including the current level, LED sequence, and player inputs.
 
 ## Group Members
 
