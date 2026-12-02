@@ -22,7 +22,8 @@ The program is written in C++ using the Arduino programming environment.
 
 The following image shows our complete circuit design created in Tinkercad.
 
-![Tinkercad Circuit Diagram](tinkercad-circuit.png)
+<img width="588" height="291" alt="Screenshot 2026-12-01 at 8 02 55 PM" src="https://github.com/user-attachments/assets/4c0b683c-049d-43c2-a755-72a2db28444c" />
+
 
 ### Pin Connections
 
